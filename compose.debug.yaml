@@ -1,0 +1,6 @@
+services:
+  likhaittechnicaltestmain:
+    image: likhaittechnicaltestmain
+    build:
+      context: .
+      dockerfile: ./Dockerfile
